@@ -1,0 +1,54 @@
+{
+  "model_name": "lead-scoring-model",
+  "model_version": "1.0.0",
+  "training_date": "2026-12-30T04:51:45+00:00",
+  "dataset_type": "synthetic (not real customer data)",
+  "dataset_size": 6000,
+  "train_size": 4800,
+  "test_size": 1200,
+  "feature_names": [
+    "age",
+    "income",
+    "website_visits",
+    "emails_opened",
+    "pages_viewed",
+    "days_since_last_contact",
+    "requested_demo",
+    "source"
+  ],
+  "target_column": "converted",
+  "selected_model": "LogisticRegression",
+  "evaluation_metric": "roc_auc (5-fold stratified cross-validation)",
+  "selection_rule": "Prefer LogisticRegression if within 0.01 of the best",
+  "class_thresholds": {
+    "hot_min": 0.7,
+    "warm_min": 0.4
+  },
+  "random_state": 42,
+  "classifier_params": {
+    "C": 1.0,
+    "class_weight": null,
+    "dual": false,
+    "fit_intercept": true,
+    "intercept_scaling": 1,
+    "l1_ratio": null,
+    "max_iter": 2000,
+    "multi_class": "deprecated",
+    "n_jobs": null,
+    "penalty": "l2",
+    "random_state": 42,
+    "solver": "lbfgs",
+    "tol": 0.0001,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "library_versions": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.0",
+    "seaborn": "0.13.2",
+    "scikit-learn": "1.6.1",
+    "joblib": "1.6.0"
+  },
+  "python_version": "3.13.18"
+}

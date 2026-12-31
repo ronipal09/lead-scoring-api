@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Django / data
+db.sqlite3
+*.sqlite3
+logs/
+*.log
+media/
+staticfiles/
+
+# Node
+node_modules/
+
+# OS / editors
+.DS_Store
+__MACOSX/
+.idea/
+.vscode/
